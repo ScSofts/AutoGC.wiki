@@ -1,4 +1,4 @@
-The AutoGC namespace consists:
+The AutoGC namespace consists:<br>
 1.` GC_Init(); ` and ` GC_Shut(); `. This two functions must be called in the main function <br>
 2. ` class Object `,and all objects in the heaps MUST be based on it<br>
 3. `class Hanged<class MemType>`,this class cannot be used by yourself. You can just call ` return heap.Escape(Obj); ` to avoid ` MemType & Obj ` being collected.<br>
