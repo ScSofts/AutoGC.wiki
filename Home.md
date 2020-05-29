@@ -24,3 +24,13 @@ int main(void){
  return 0;
 }
 ```
+
+## <a color="red">4</a> Steps to use GC:
+
+1. Initialize the GC
+
+2. create a heap (shouldn't in main function)
+
+3. call heap.New
+
+4. shutdown the GC
