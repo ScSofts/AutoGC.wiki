@@ -25,7 +25,7 @@ int main(void){
 }
 ```
 
-## <a color="red">4</a> Steps to use GC:
+## <a style="color:red !important;">4</a> Steps to use GC:
 
 1. Initialize the GC
 
